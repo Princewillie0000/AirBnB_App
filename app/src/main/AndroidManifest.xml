@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@null"
+        android:fullBackupContent="false"
+        android:hasFragileUserData="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AibBnBApp">
+        <meta-data
+            android:name="com.google.android.gms.maps.API_KEY"
+            android:value="AIzaSyBT965lKWkSdCwmBLzc3pT2RndaMzrX1w0" />
+
+        <activity
+            android:name=".RegisterScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginScreen"
+            android:exported="false"
+            />
+
+        <activity android:name=".MainActivity"
+            android:exported="false"
+            />
+
+        <activity android:name=".TravellerScreen"
+            android:exported="false"
+            />
+
+        <activity android:name=".AddEditPropertyScreen"
+            android:exported="false"
+            />
+
+        <activity android:name=".PropertyDetails"
+            android:exported="false"
+            />
+
+        <activity android:name=".BookingHistoryScreen"
+            android:exported="false"
+            />
+
+        <activity android:name=".BookingFormScreen"
+            android:exported="false"
+            />
+
+        <activity android:name=".PaymentScreen"
+            android:exported="false"
+            />
+
+
+    </application>
+
+
+</manifest>
